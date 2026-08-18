@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.game-body{
+    width: 400px;
+    height: 300px;
+    z-index: -2;
+}
+.game-body-top-side{
+    width: 400px;
+    height: 180px;
+    background-color: #1E92FF;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+.tree{
+    width: 80px;
+    height: 120px;
+    margin-left: 20px;
+    position: relative;
+}
+.tree-crown-top-side{
+    width: 80px;
+    height: 60px;
+    position: relative;
+}
+.tree-crown-top-side-head, .tree-crown-left-side, .tree-crown-right-side, .tree-crown-bottom-side{
+    width: 40px;
+    height: 40px;
+    background-color: #69D10A;
+    border-radius: 50%;
+}
+.tree-crown-top-side-head{
+    position: absolute;
+    top: 0;
+    left: 20px;
+}
+.tree-middle-side{
+    width: 80px;
+    height: 40px;
+    display: flex;
+    position: absolute;
+    top: 20px;
+}
+.tree-crown-bottom-side{
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    z-index: 1;
+}
+.tree-trunk{
+    width: 20px;
+    height: 70px;
+    background-color: #441A0A;
+    position: absolute;
+    bottom: 0;
+    left: 30px;
+}
+
+.grass-circle{
+    width: 40px;
+    height: 50px;
+    margin-right: 50px;
+    position: relative;
+}
+.grass-circle-top, .grass-circle-bottom{
+    width: 40px;
+    height: 40px;
+    background-color: #69D10A;
+    border-radius: 50%;
+}
+.grass-circle-bottom{
+    position: absolute;
+    bottom: -10px;
+}
+.grass{
+    width: 400px;
+    height: 40px;
+    background-color: #69D10A;
+}
+.footer{
+    width: 400px;
+    height: 80px;
+    background-color: #6F6100;
+}
